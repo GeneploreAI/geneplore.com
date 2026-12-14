@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"palate": {
+			"url": "https://mcp.palatemcp.com/api/mcp",
+			"type": "http"
+		}
+	}
+}
